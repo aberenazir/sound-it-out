@@ -1,6 +1,6 @@
 // Sound It Out service worker: keeps the app working offline and fetches new versions in the background.
 // A new version waits until the learner taps Update, so a lesson is never interrupted.
-const VERSION = "066844c826";
+const VERSION = "80ffd19ee6";
 const FILES = [
  "./",
  "index.html",
@@ -9,22 +9,22 @@ const FILES = [
  "icons/icon-512.png",
  "icons/icon-maskable-512.png",
  "icons/apple-touch-icon.png",
- "voice/00.3ae4525cef.js",
- "voice/01.d5da1f1682.js",
- "voice/02.fcfe995173.js",
- "voice/03.55cef23a1a.js",
- "voice/04.40f4810514.js",
- "voice/05.d926d6714b.js",
- "voice/06.309fe49d25.js",
- "voice/07.62ef7fba22.js",
- "voice/08.4086977e37.js",
- "voice/09.f743a35677.js",
- "voice/10.996a233691.js",
- "voice/11.2c18f98570.js",
- "voice/12.8cb7660909.js",
- "voice/13.60a9ebe029.js",
- "voice/14.79c729126d.js",
- "voice/15.cf1860050d.js"
+ "voice/00.58d1bc6e4e.js",
+ "voice/01.3316a72d3a.js",
+ "voice/02.e6911b46b2.js",
+ "voice/03.c71636b017.js",
+ "voice/04.50d5ba2067.js",
+ "voice/05.087c5fc60a.js",
+ "voice/06.4ba31094bd.js",
+ "voice/07.b50dfee601.js",
+ "voice/08.afb3ba8865.js",
+ "voice/09.ff32a6fb10.js",
+ "voice/10.301ee6ea4a.js",
+ "voice/11.241f59b2a2.js",
+ "voice/12.736e7ecaf1.js",
+ "voice/13.bc6476c63e.js",
+ "voice/14.9e0b0aaa47.js",
+ "voice/15.d776bbe365.js"
 ];
 const CACHE = "sio-" + VERSION;
 const FONTS = "sio-fonts";
