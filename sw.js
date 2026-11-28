@@ -1,6 +1,6 @@
 // Sound It Out service worker: keeps the app working offline and fetches new versions in the background.
 // A new version waits until the learner taps Update, so a lesson is never interrupted.
-const VERSION = "80ffd19ee6";
+const VERSION = "0194a63b66";
 const FILES = [
  "./",
  "index.html",

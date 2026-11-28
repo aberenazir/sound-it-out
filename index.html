@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Sound It Out</title>
+<title>ThumbStudio Sound It Out</title>
 <meta name="theme-color" content="#1D6A4C">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Sound It Out">
+<meta name="apple-mobile-web-app-title" content="ThumbStudio Sound It Out">
 <style>body{margin:0}img{max-width:100%}</style>
-<script>window.SIO_PWA = {"version": "80ffd19ee6"};</script>
+<script>window.SIO_PWA = {"version": "0194a63b66"};</script>
 </head>
 <body>
-<title>Sound It Out</title>
+<title>ThumbStudio Sound It Out</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1552,7 +1552,7 @@ function renderWho() {
   demoBlend.addEventListener("click", () => Speech.seq(blendParts(["s", "a", "t"], "sat", demoTiles)));
 
   scr.append(
-    h("div", { class: "brand" }, h("div", { class: "brand-mark" }, "a"), h("div", {}, h("h1", {}, "Sound It Out"), h("p", { class: "muted small" }, "Learn to read, one sound at a time"))),
+    h("div", { class: "brand" }, h("div", { class: "brand-mark" }, "a"), h("div", {}, h("h1", {}, "ThumbStudio Sound It Out"), h("p", { class: "muted small" }, "Learn to read, one sound at a time"))),
     !Speech.ok && !Object.keys(AUDIO).length ? h("p", { class: "notice" }, "This browser can't speak out loud, and this app needs that. Open it in Chrome on an Android phone, or Safari on an iPhone.") : "",
     h("div", { class: "hero" },
       h("p", {}, "Ten minutes a day. The app speaks every instruction, so you don't need to read to use it. You start with letter sounds, then words, then sentences, then short stories with questions."),
@@ -2440,7 +2440,7 @@ function installCard() {
     : ["Tap the browser menu (⋮ at the top right).", "Tap \"Install app\" or \"Add to Home screen\"."];
   return h("div", { class: "install-card" },
     h("div", { class: "row" }, h("img", { src: "icons/icon-192.png", alt: "" }),
-      h("div", {}, h("h2", {}, "Install Sound It Out"), h("p", { class: "muted small" }, "Put it on the home screen like a normal app. It works offline and updates itself."))),
+      h("div", {}, h("h2", {}, "Install ThumbStudio Sound It Out"), h("p", { class: "muted small" }, "Put it on the home screen like a normal app. It works offline and updates itself."))),
     PWA.prompt
       ? h("button", { class: "btn btn-go btn-block", onclick: async () => {
           const p = PWA.prompt; PWA.prompt = null;

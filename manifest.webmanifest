@@ -1,6 +1,6 @@
 {
- "name": "Sound It Out",
- "short_name": "Sound It Out",
+ "name": "ThumbStudio Sound It Out",
+ "short_name": "TS Sound It Out",
  "description": "Learn to read, one sound at a time.",
  "start_url": "./",
  "scope": "./",
